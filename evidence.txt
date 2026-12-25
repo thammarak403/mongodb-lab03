@@ -1,0 +1,25 @@
+# MongoDB Lab03 - Evidence
+
+ชื่อนักศึกษา: Thammarak 6804101403
+
+## ข้อ 11: insertOne()
+เพิ่มร้านของน้ำ
+_id: L03-01
+ผลลัพธ์: acknowledged = true
+
+## ข้อ 12: insertMany()
+เพิ่มเอกสาร L03-02 และ L03-03
+ผลลัพธ์: acknowledged = true
+
+## ข้อ 13: updateOne()
+เปลี่ยนจังหวัดเป็นเชียงใหม่ และเพิ่ม seats 4 ที่
+
+## ข้อ 14: updateMany() และ $addToSet
+เพิ่ม Coffee Shop ใน food_types
+รันคำสั่ง 2 ครั้ง
+ตรวจสอบว่าไม่มีข้อมูลซ้ำ
+
+## ข้อ 15: deleteMany()
+deletedCount: 3
+เอกสาร L03 ที่เหลือ: 0
+จำนวนเอกสารทั้งหมด: 13035
